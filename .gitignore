@@ -1,0 +1,17 @@
+# Packet Tracer temporary files
+*.tmp
+*.bak
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Editor files
+.vscode/
+.idea/
+
+# Keep project outputs intentional
+captures/*.png
+captures/*.jpg
+captures/*.jpeg
+!captures/README.md
