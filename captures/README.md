@@ -1,8 +1,8 @@
-# Captures a ajouter
+# Captures du projet
 
-Ajouter ici les captures d'ecran Packet Tracer du projet.
+Ce dossier sert a ranger les captures d'ecran utilisees dans le rapport.
 
-Noms conseilles :
+Noms de fichiers conseilles :
 
 - `01-topologie.png`
 - `02-show-vlan-brief.png`
@@ -10,4 +10,4 @@ Noms conseilles :
 - `04-dns-service.png`
 - `05-ping-intranet-local.png`
 
-Ces captures sont ignorees par defaut dans `.gitignore` pour eviter d'ajouter de gros fichiers par erreur. Si tu veux les versionner, supprime les lignes `captures/*.png`, `captures/*.jpg` et `captures/*.jpeg` du `.gitignore`.
+Les captures permettent de montrer la topologie, la configuration des VLAN, l'attribution DHCP et les tests de connectivite.

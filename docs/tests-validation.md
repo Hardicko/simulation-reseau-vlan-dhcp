@@ -17,6 +17,8 @@ Resultat attendu :
 | PC-ETUD-1 | 20 | `192.168.20.x` |
 | PC-ETUD-2 | 20 | `192.168.20.x` |
 
+Si un poste affiche `0.0.0.0`, repasser dans `Desktop > IP Configuration`, choisir `DHCP`, puis verifier le cablage et le VLAN du port switch.
+
 ## Test 2 - Connectivite avec la passerelle
 
 Depuis PC-ADMIN-1 :
@@ -42,7 +44,7 @@ ping 192.168.20.21
 ping 192.168.30.10
 ```
 
-Resultat attendu : les pings repondent si les adresses correspondent aux machines actives.
+Resultat attendu : les pings repondent lorsque les machines sont allumees et que les adresses correspondent aux postes actifs.
 
 ## Test 4 - Resolution DNS
 

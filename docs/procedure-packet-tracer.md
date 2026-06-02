@@ -25,7 +25,7 @@ Ajouter les equipements suivants :
 
 ## 3. Configurer le switch
 
-Ouvrir le terminal de S1 et coller la configuration :
+Ouvrir le terminal de S1 et appliquer la configuration du fichier suivant :
 
 ```text
 configs/switch-s1.txt
@@ -40,7 +40,7 @@ show interfaces trunk
 
 ## 4. Configurer le routeur
 
-Ouvrir le terminal de R1 et coller la configuration :
+Ouvrir le terminal de R1 et appliquer la configuration du fichier suivant :
 
 ```text
 configs/routeur-r1.txt
@@ -77,3 +77,7 @@ Enregistrer le fichier Packet Tracer sous :
 ```text
 packet-tracer/simulation-reseau-vlan-dhcp.pkt
 ```
+
+## 8. Point de controle important
+
+Si un PC affiche `0.0.0.0` avec la commande `ipconfig`, il ne recoit pas le DHCP. Dans ce cas, verifier le port du PC sur le switch, le VLAN affecte au port, puis le trunk entre S1 et R1.

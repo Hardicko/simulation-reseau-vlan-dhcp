@@ -2,7 +2,7 @@
 
 ## 1. Introduction
 
-Ce projet presente la conception et la simulation d'un reseau local segmente en VLAN. L'objectif est de separer les services d'une petite organisation tout en permettant la communication controlee entre les VLAN grace au routage inter-VLAN.
+Ce projet presente la conception et la simulation d'un reseau local segmente en VLAN. L'objectif est de separer les services d'une petite organisation tout en gardant une communication possible entre les VLAN grace au routage inter-VLAN.
 
 ## 2. Objectifs
 
@@ -18,7 +18,7 @@ Les objectifs techniques sont :
 
 ## 3. Topologie
 
-La topologie utilise un routeur R1, un switch S1, quatre postes clients et un serveur DNS.
+La topologie utilise un routeur R1, un switch S1, quatre postes clients et un serveur DNS. Le lien entre R1 et S1 transporte les VLAN 10, 20 et 30 en mode trunk.
 
 Capture a ajouter :
 
@@ -48,7 +48,7 @@ captures/02-show-vlan-brief.png
 
 ## 6. Configuration DHCP
 
-Le routeur R1 fournit un pool DHCP par VLAN. Les adresses de `x.x.x.1` a `x.x.x.20` sont reservees pour les equipements reseau et les serveurs.
+Le routeur R1 fournit un pool DHCP par VLAN. Les adresses de `x.x.x.1` a `x.x.x.20` sont reservees afin de garder de la place pour les passerelles et les equipements fixes.
 
 Capture a ajouter :
 
@@ -76,6 +76,10 @@ captures/04-dns-service.png
 | Ping `intranet.local` | Resolution DNS puis reponse |
 | `show vlan brief` | Ports associes aux bons VLAN |
 
-## 9. Conclusion
+## 9. Probleme rencontre et correction
+
+Lors de la verification, certains postes clients affichaient `0.0.0.0` comme adresse IPv4. Cela indiquait que le DHCP n'etait pas recu par les PC. La correction a consiste a verifier le cablage, les ports d'acces du switch et le lien trunk entre le switch et le routeur. Apres correction, les clients ont recu une adresse du bon VLAN et les tests de ping vers la passerelle et vers le serveur DNS ont fonctionne.
+
+## 10. Conclusion
 
 La simulation montre une architecture reseau simple, lisible et evolutive. Les VLAN permettent d'organiser les postes par service, le DHCP simplifie l'administration des adresses IP, et le DNS interne facilite l'acces aux ressources de l'entreprise.

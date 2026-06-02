@@ -1,12 +1,12 @@
-# Fichier Packet Tracer
+# Simulation Packet Tracer
 
-Enregistrer ici la simulation Cisco Packet Tracer :
+Ce dossier contient la simulation Cisco Packet Tracer du projet :
 
 ```text
 simulation-reseau-vlan-dhcp.pkt
 ```
 
-Le fichier `.pkt` doit etre cree manuellement avec Cisco Packet Tracer en suivant la procedure dans :
+La procedure de configuration est disponible dans :
 
 ```text
 docs/procedure-packet-tracer.md

@@ -1,10 +1,10 @@
 # simulation-reseau-vlan-dhcp
 
-Projet simple de simulation reseau pour une Licence 3 Reseaux.
+Projet de simulation reseau realise dans le cadre d'une Licence 3 Reseaux.
 
 ## Objectif
 
-Ce projet documente une petite infrastructure d'entreprise simulee avec Cisco Packet Tracer. Il met en place :
+Ce projet presente une petite infrastructure d'entreprise simulee avec Cisco Packet Tracer. La simulation met en place :
 
 - une segmentation en VLAN ;
 - un plan d'adressage IPv4 ;
@@ -23,7 +23,7 @@ Une petite entreprise souhaite separer son reseau en trois services :
 | 20 | Etudiants | 192.168.20.0/24 | 192.168.20.1 |
 | 30 | Serveurs | 192.168.30.0/24 | 192.168.30.1 |
 
-Le routeur assure le routage inter-VLAN avec la methode router-on-a-stick. Le switch gere les VLAN et le lien trunk vers le routeur. Le serveur du VLAN 30 fournit le DNS interne.
+Le routeur assure le routage inter-VLAN avec la methode router-on-a-stick. Le switch gere les VLAN et le lien trunk vers le routeur. Le serveur place dans le VLAN 30 fournit le service DNS interne.
 
 ## Structure du depot
 
@@ -41,6 +41,7 @@ simulation-reseau-vlan-dhcp/
     tests-validation.md
   packet-tracer/
     README.md
+    simulation-reseau-vlan-dhcp.pkt
   captures/
     README.md
 ```
@@ -70,8 +71,12 @@ simulation-reseau-vlan-dhcp/
 3. Appliquer les configurations dans `configs/`.
 4. Realiser les tests dans `docs/tests-validation.md`.
 5. Ajouter les captures dans `captures/`.
-6. Completer le fichier Packet Tracer dans `packet-tracer/`.
+6. Ouvrir le fichier Packet Tracer dans `packet-tracer/` pour consulter ou modifier la simulation.
 
 ## Resultat attendu
 
 Chaque poste recoit une adresse IP automatiquement via DHCP, peut joindre sa passerelle, peut joindre le serveur DNS, et peut resoudre le nom interne `intranet.local`.
+
+## Verification rapide
+
+En cas de panne, il faut d'abord verifier l'adresse IP du poste client avec `ipconfig`. Une adresse `0.0.0.0` ou `169.254.x.x` indique que le poste n'a pas recu d'adresse DHCP. Il faut alors verifier le cablage, le VLAN du port switch et le lien trunk entre le switch et le routeur.

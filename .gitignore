@@ -10,8 +10,4 @@ Thumbs.db
 .vscode/
 .idea/
 
-# Keep project outputs intentional
-captures/*.png
-captures/*.jpg
-captures/*.jpeg
-!captures/README.md
+# Keep captures and Packet Tracer files only when they are part of the project
